@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IAS 1 Digital Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand">IAS 1 Portfolio</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#concepts">Security Concepts</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#reflection">Reflection</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Information Assurance &amp; Security 1</p>
+        <h1>Building Reliable, Security-Minded Systems</h1>
+        <p class="lead">
+          Digital portfolio documenting key security principles, practical builds,
+          and core takeaways from Information Assurance and Security 1.
+        </p>
+        <div class="hero-actions">
+          <a href="#concepts" class="btn primary">Explore Concepts</a>
+          <a href="#projects" class="btn secondary">View Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="concepts" class="section">
+      <div class="container">
+        <h2>Core Security Concepts</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>CIA Triad</h3>
+            <p>
+              Balancing confidentiality (restricting unauthorized access), integrity
+              (preventing unauthorized alteration), and availability (ensuring timely access).
+            </p>
+          </article>
+          <article class="card">
+            <h3>Access Control &amp; Auth</h3>
+            <p>
+              Enforcing least privilege, strong credential handling, and clear session
+              or permission boundaries across applications.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Risk &amp; Threat Awareness</h3>
+            <p>
+              Identifying assets, evaluating likelihood and impact, and prioritizing
+              controls where exposure is highest.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2>Projects &amp; Builds</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Project Title 01</h3>
+            <p>
+              Summarize what the application or system does, the technologies used,
+              and how you approached data validation, access, or reliability.
+            </p>
+            <p class="meta">Stack: HTML, CSS, JavaScript</p>
+          </article>
+          <article class="card">
+            <h3>Project Title 02</h3>
+            <p>
+              Highlight a second project, lab activity, or workflow where you applied
+              structured logic or security-conscious design choices.
+            </p>
+            <p class="meta">Stack: Web / System Integration</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reflection" class="section">
+      <div class="container">
+        <h2>Course Reflection</h2>
+        <p class="prose">
+          Write a short reflection on what stood out most in IAS 1—such as why security
+          needs to be considered early rather than bolted on at the end, and how these
+          principles apply to everyday software development.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Information Assurance &amp; Security 1 Portfolio</span>
+      <span id="year"></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
